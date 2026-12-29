@@ -18,7 +18,7 @@ export const fullhouse: AppEntry = {
   icon,
   screenshots: [shot1, shot2, shot3, shot4, shot5, shot6, shot7, shot8],
   play: "https://play.google.com/store/apps/details?id=com.skymanlabs.fullhouse",
-  appStore: "", // TODO: real App Store URL once published (shows "Coming soon" until set)
+  appStore: "https://apps.apple.com/app/id6837404854",
   description:
     "Tambola (Housie) turns any phone into the caller for game night. Draw numbers with a tap or hands-free auto-call, hear every number announced aloud in your language, manage the prize pool and split it across patterns, and mark your own ticket as the caller plays. Local-first and offline — no account, no sign-up.",
   features: [
